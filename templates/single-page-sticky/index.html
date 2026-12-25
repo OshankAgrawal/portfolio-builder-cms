@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Portfolio</title>
+  <link rel="stylesheet" href="./base.css">
+  <link rel="stylesheet" href="./layout.css">
+  <link id="active-theme-css" rel="stylesheet" href="./themes/warm-paper.css">
+  <script defer src="./content-loader.js"></script>
+</head>
+<body data-layout-template="single-page-sticky" data-card-style="bordered">
+  <a class="skip-link" href="#pf-sections">Skip to content</a>
+
+  <header class="sticky-header">
+    <div class="wrap sticky-bar">
+      <a class="brand" href="#hero" data-bind="brand_name">Portfolio</a>
+      <button id="menu-toggle" class="menu-btn" type="button" aria-controls="pf-nav" aria-expanded="false" aria-label="Toggle navigation">
+        <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+      </button>
+      <nav id="pf-nav" class="pf-nav" data-slot="nav" aria-label="Main navigation"></nav>
+    </div>
+  </header>
+
+  <main class="wrap" id="pf-sections"></main>
+
+  <footer class="pf-footer">
+    <div class="wrap pf-footer-inner">
+      <span data-bind="copyright">© 2026</span>
+      <div data-slot="socials"></div>
+    </div>
+  </footer>
+</body>
+</html>

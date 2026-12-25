@@ -1,0 +1,28 @@
+/* Theme: Frosted Glass (frosted-aurora)
+ * Category: Dark | Source: ui-ux-pro-max
+ * Font pairing: Outfit + Inter
+ */
+:root {
+  --bg: #0B1324;
+  --surface: rgba(255, 255, 255, 0.06);
+  --surface-2: rgba(255, 255, 255, 0.10);
+  --border: rgba(255, 255, 255, 0.14);
+  --border-strong: rgba(255, 255, 255, 0.24);
+  --text: #F1F5F9;
+  --muted: #A8B8CE;
+  --accent: #38BDF8;
+  --accent-soft: rgba(56, 189, 248, 0.16);
+  --accent-fg: #082032;
+  --font-heading: 'Outfit', system-ui, sans-serif;
+  --font-body: 'Inter', system-ui, sans-serif;
+  --font-mono: 'JetBrains Mono', monospace;
+  --radius-card: 16px;
+  --radius-btn: 10px;
+  --radius-badge: 999px;
+  --shadow-card: 0 8px 32px rgba(2, 6, 23, 0.35);
+  --heading-weight: 700;
+  --heading-tracking: -0.025em;
+  --section-gap: 5rem;
+  --bg-pattern: radial-gradient(circle at 15% 10%, rgba(56, 189, 248, 0.16), transparent 40%), radial-gradient(circle at 85% 25%, rgba(45, 212, 191, 0.11), transparent 42%);
+  --bg-size: cover;
+}

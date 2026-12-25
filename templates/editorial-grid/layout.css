@@ -1,0 +1,123 @@
+/* Layout: editorial-grid
+ * Magazine / bento-grid hero with bold display type and asymmetric project showcase.
+ */
+.editorial-header {
+  border-bottom: 2px solid var(--border-strong);
+  background: var(--bg);
+}
+.editorial-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  min-height: 60px;
+}
+.brand {
+  font-family: var(--font-heading);
+  font-weight: var(--heading-weight);
+  font-size: 1.25rem;
+  letter-spacing: -0.03em;
+  text-decoration: none;
+  text-transform: uppercase;
+}
+.pf-nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem 1.15rem;
+}
+.pf-nav a {
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  text-decoration: none;
+  color: var(--muted);
+}
+.pf-nav a:hover { color: var(--accent); }
+
+.menu-btn {
+  display: none;
+  background: var(--surface);
+  border: 1px solid var(--border-strong);
+  border-radius: var(--radius-btn);
+  padding: 6px 8px;
+  color: var(--text);
+  cursor: pointer;
+}
+
+/* Bold editorial bento hero */
+.hero-section {
+  border-bottom: 1px solid var(--border);
+}
+.hero-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1.6fr) minmax(0, 0.8fr);
+  gap: 2rem;
+  align-items: end;
+}
+.hero-copy h1 {
+  font-size: clamp(2.8rem, 6.2vw, 5.1rem);
+  line-height: 1.03;
+  letter-spacing: -0.04em;
+}
+.hero-portrait {
+  max-width: 280px;
+  border-color: var(--border-strong);
+}
+
+.pf-section {
+  border-top: 2px solid var(--border-strong);
+}
+.pf-section.hero-section { border-top: none; }
+
+/* Asymmetric bento lead project card */
+.projects-grid .project-card.lead-card {
+  grid-column: span 2;
+  display: grid;
+  grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr);
+}
+.projects-grid .project-card.lead-card .project-thumb {
+  aspect-ratio: auto;
+  min-height: 260px;
+  border-bottom: none;
+  border-right: 1px solid var(--border);
+}
+.projects-grid .project-card.lead-card .project-body {
+  justify-content: center;
+  padding: 1.75rem;
+}
+.projects-grid .project-card.lead-card h3 {
+  font-size: 1.55rem;
+}
+
+@media (max-width: 860px) {
+  .menu-btn { display: inline-flex; }
+  .pf-nav {
+    display: none;
+    position: absolute;
+    left: 0;
+    right: 0;
+    top: 60px;
+    z-index: 40;
+    background: var(--surface);
+    border-bottom: 2px solid var(--border-strong);
+    flex-direction: column;
+    padding: 0.75rem 1.25rem 1.1rem;
+  }
+  .pf-nav.open { display: flex; }
+  .hero-layout {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+  }
+  .hero-portrait { justify-self: start; max-width: 220px; }
+  .projects-grid .project-card.lead-card {
+    grid-column: span 1;
+    grid-template-columns: 1fr;
+  }
+  .projects-grid .project-card.lead-card .project-thumb {
+    aspect-ratio: 16 / 9;
+    min-height: 0;
+    border-right: none;
+    border-bottom: 1px solid var(--border);
+  }
+}

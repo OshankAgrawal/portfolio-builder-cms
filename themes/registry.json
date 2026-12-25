@@ -1,0 +1,698 @@
+{
+  "version": "1.0.0",
+  "categories": [
+    "All",
+    "Light",
+    "Dark",
+    "Editorial",
+    "Minimal",
+    "Bold",
+    "Generated"
+  ],
+  "themes": [
+    {
+      "id": "atelier",
+      "name": "Atelier",
+      "category": "Editorial",
+      "source": "hallmark",
+      "tags": [
+        "Editorial",
+        "Light",
+        "Serif",
+        "Hallmark"
+      ],
+      "description": "Warm parchment paper with sharp editorial corners, classical serif headings, and muted terracotta accents inspired by independent design houses.",
+      "font_pairing": "Instrument Serif + Hanken Grotesk",
+      "google_fonts_url": "https://fonts.googleapis.com/css2?family=Instrument+Serif%3Aital%400%3B1&family=Hanken+Grotesk%3Awght%40400%3B500%3B600%3B700&family=JetBrains+Mono%3Awght%40400%3B500&display=swap",
+      "color_swatches": [
+        "#F7F3EC",
+        "#FDFBF7",
+        "#1C1917",
+        "#9E4427"
+      ],
+      "layout_compatibility": [
+        "single-page-sticky",
+        "split-sidebar",
+        "editorial-grid"
+      ],
+      "card_style": "bordered",
+      "css_file": "themes/atelier.css",
+      "defaults": {
+        "primary_color": "#9E4427",
+        "background_color": "#F7F3EC",
+        "surface_color": "#FDFBF7",
+        "text_color": "#1C1917",
+        "font_heading": "'Instrument Serif', Georgia, serif",
+        "font_body": "'Hanken Grotesk', system-ui, sans-serif",
+        "border_radius": "2px",
+        "card_style": "bordered"
+      }
+    },
+    {
+      "id": "cobalt",
+      "name": "Cobalt",
+      "category": "Bold",
+      "source": "hallmark",
+      "tags": [
+        "Bold",
+        "Light",
+        "Tech",
+        "Hallmark"
+      ],
+      "description": "Crisp cool-white engineering canvas with geometric sans typography, monospace metadata, and electric cobalt precision accents.",
+      "font_pairing": "Space Grotesk + Inter",
+      "google_fonts_url": "https://fonts.googleapis.com/css2?family=Space+Grotesk%3Awght%40500%3B600%3B700&family=Inter%3Awght%40400%3B500%3B600&family=JetBrains+Mono%3Awght%40400%3B500&display=swap",
+      "color_swatches": [
+        "#F6F8FC",
+        "#FFFFFF",
+        "#0F172A",
+        "#1D4ED8"
+      ],
+      "layout_compatibility": [
+        "single-page-sticky",
+        "split-sidebar",
+        "editorial-grid"
+      ],
+      "card_style": "bordered",
+      "css_file": "themes/cobalt.css",
+      "defaults": {
+        "primary_color": "#1D4ED8",
+        "background_color": "#F6F8FC",
+        "surface_color": "#FFFFFF",
+        "text_color": "#0F172A",
+        "font_heading": "'Space Grotesk', system-ui, sans-serif",
+        "font_body": "'Inter', system-ui, sans-serif",
+        "border_radius": "10px",
+        "card_style": "bordered"
+      }
+    },
+    {
+      "id": "studio",
+      "name": "Studio",
+      "category": "Minimal",
+      "source": "hallmark",
+      "tags": [
+        "Minimal",
+        "Light",
+        "Monochrome",
+        "Hallmark"
+      ],
+      "description": "Restrained gallery-white minimalism built on hairline borders, generous whitespace, and disciplined monochrome hierarchy.",
+      "font_pairing": "Plus Jakarta Sans + Inter",
+      "google_fonts_url": "https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans%3Awght%40500%3B600%3B700%3B800&family=Inter%3Awght%40400%3B500%3B600&family=IBM+Plex+Mono%3Awght%40400%3B500&display=swap",
+      "color_swatches": [
+        "#FAFAFA",
+        "#FFFFFF",
+        "#18181B",
+        "#71717A"
+      ],
+      "layout_compatibility": [
+        "single-page-sticky",
+        "split-sidebar",
+        "editorial-grid"
+      ],
+      "card_style": "flat",
+      "css_file": "themes/studio.css",
+      "defaults": {
+        "primary_color": "#18181B",
+        "background_color": "#FAFAFA",
+        "surface_color": "#FFFFFF",
+        "text_color": "#18181B",
+        "font_heading": "'Plus Jakarta Sans', system-ui, sans-serif",
+        "font_body": "'Inter', system-ui, sans-serif",
+        "border_radius": "8px",
+        "card_style": "flat"
+      }
+    },
+    {
+      "id": "furrow",
+      "name": "Furrow",
+      "category": "Editorial",
+      "source": "hallmark",
+      "tags": [
+        "Editorial",
+        "Light",
+        "Earthy",
+        "Hallmark"
+      ],
+      "description": "Structured ledger paper with earthy forest-green ink, warm cream stock, and serif clarity suited to thoughtful builders and researchers.",
+      "font_pairing": "Lora + Work Sans",
+      "google_fonts_url": "https://fonts.googleapis.com/css2?family=Lora%3Awght%40500%3B600%3B700&family=Work+Sans%3Awght%40400%3B500%3B600&family=JetBrains+Mono%3Awght%40400%3B500&display=swap",
+      "color_swatches": [
+        "#F4F2EA",
+        "#FCFAF4",
+        "#1F2A22",
+        "#2E5A3C"
+      ],
+      "layout_compatibility": [
+        "single-page-sticky",
+        "split-sidebar",
+        "editorial-grid"
+      ],
+      "card_style": "bordered",
+      "css_file": "themes/furrow.css",
+      "defaults": {
+        "primary_color": "#2E5A3C",
+        "background_color": "#F4F2EA",
+        "surface_color": "#FCFAF4",
+        "text_color": "#1F2A22",
+        "font_heading": "'Lora', Georgia, serif",
+        "font_body": "'Work Sans', system-ui, sans-serif",
+        "border_radius": "6px",
+        "card_style": "bordered"
+      }
+    },
+    {
+      "id": "dose",
+      "name": "Dose",
+      "category": "Light",
+      "source": "hallmark",
+      "tags": [
+        "Light",
+        "Minimal",
+        "Clean",
+        "Hallmark"
+      ],
+      "description": "Clinical calm with cool porcelain surfaces, crisp teal utility accents, and high-legibility sans typography for data and systems engineers.",
+      "font_pairing": "DM Sans + IBM Plex Mono",
+      "google_fonts_url": "https://fonts.googleapis.com/css2?family=DM+Sans%3Awght%40400%3B500%3B600%3B700&family=IBM+Plex+Mono%3Awght%40400%3B500&display=swap",
+      "color_swatches": [
+        "#F2F7F6",
+        "#FFFFFF",
+        "#102220",
+        "#0F766E"
+      ],
+      "layout_compatibility": [
+        "single-page-sticky",
+        "split-sidebar",
+        "editorial-grid"
+      ],
+      "card_style": "elevated",
+      "css_file": "themes/dose.css",
+      "defaults": {
+        "primary_color": "#0F766E",
+        "background_color": "#F2F7F6",
+        "surface_color": "#FFFFFF",
+        "text_color": "#102220",
+        "font_heading": "'DM Sans', system-ui, sans-serif",
+        "font_body": "'DM Sans', system-ui, sans-serif",
+        "border_radius": "12px",
+        "card_style": "elevated"
+      }
+    },
+    {
+      "id": "coral",
+      "name": "Coral",
+      "category": "Light",
+      "source": "hallmark",
+      "tags": [
+        "Light",
+        "Warm",
+        "Bold",
+        "Hallmark"
+      ],
+      "description": "Sunlit ivory paper paired with expressive Fraunces display headings and lively vermilion-coral accents without visual clutter.",
+      "font_pairing": "Fraunces + Plus Jakarta Sans",
+      "google_fonts_url": "https://fonts.googleapis.com/css2?family=Fraunces%3Aopsz%2Cwght%409..144%2C500%3B9..144%2C600%3B9..144%2C700&family=Plus+Jakarta+Sans%3Awght%40400%3B500%3B600%3B700&family=JetBrains+Mono%3Awght%40400%3B500&display=swap",
+      "color_swatches": [
+        "#FFF9F5",
+        "#FFFFFF",
+        "#231815",
+        "#C84B31"
+      ],
+      "layout_compatibility": [
+        "single-page-sticky",
+        "split-sidebar",
+        "editorial-grid"
+      ],
+      "card_style": "elevated",
+      "css_file": "themes/coral.css",
+      "defaults": {
+        "primary_color": "#C84B31",
+        "background_color": "#FFF9F5",
+        "surface_color": "#FFFFFF",
+        "text_color": "#231815",
+        "font_heading": "'Fraunces', Georgia, serif",
+        "font_body": "'Plus Jakarta Sans', system-ui, sans-serif",
+        "border_radius": "14px",
+        "card_style": "elevated"
+      }
+    },
+    {
+      "id": "bloom",
+      "name": "Bloom",
+      "category": "Light",
+      "source": "hallmark",
+      "tags": [
+        "Light",
+        "Editorial",
+        "Soft",
+        "Hallmark"
+      ],
+      "description": "Soft botanical linen with graceful serif display type and poised plum-rose accents tailored for creative technologists and designers.",
+      "font_pairing": "Cormorant Garamond + Inter",
+      "google_fonts_url": "https://fonts.googleapis.com/css2?family=Cormorant+Garamond%3Awght%40500%3B600%3B700&family=Inter%3Awght%40400%3B500%3B600&family=IBM+Plex+Mono%3Awght%40400%3B500&display=swap",
+      "color_swatches": [
+        "#FAF5F6",
+        "#FFFFFF",
+        "#251A20",
+        "#8C3B5E"
+      ],
+      "layout_compatibility": [
+        "single-page-sticky",
+        "split-sidebar",
+        "editorial-grid"
+      ],
+      "card_style": "bordered",
+      "css_file": "themes/bloom.css",
+      "defaults": {
+        "primary_color": "#8C3B5E",
+        "background_color": "#FAF5F6",
+        "surface_color": "#FFFFFF",
+        "text_color": "#251A20",
+        "font_heading": "'Cormorant Garamond', Georgia, serif",
+        "font_body": "'Inter', system-ui, sans-serif",
+        "border_radius": "12px",
+        "card_style": "bordered"
+      }
+    },
+    {
+      "id": "dusk",
+      "name": "Dusk",
+      "category": "Dark",
+      "source": "hallmark",
+      "tags": [
+        "Dark",
+        "Atmospheric",
+        "Editorial",
+        "Hallmark"
+      ],
+      "description": "Deep twilight slate paired with warm parchment text and muted amber accents—atmospheric depth with zero neon glare.",
+      "font_pairing": "Instrument Serif + Inter",
+      "google_fonts_url": "https://fonts.googleapis.com/css2?family=Instrument+Serif%3Aital%400%3B1&family=Inter%3Awght%40400%3B500%3B600&family=JetBrains+Mono%3Awght%40400%3B500&display=swap",
+      "color_swatches": [
+        "#12151C",
+        "#191E28",
+        "#ECE9E2",
+        "#E2A856"
+      ],
+      "layout_compatibility": [
+        "single-page-sticky",
+        "split-sidebar",
+        "editorial-grid"
+      ],
+      "card_style": "bordered",
+      "css_file": "themes/dusk.css",
+      "defaults": {
+        "primary_color": "#E2A856",
+        "background_color": "#12151C",
+        "surface_color": "#191E28",
+        "text_color": "#ECE9E2",
+        "font_heading": "'Instrument Serif', Georgia, serif",
+        "font_body": "'Inter', system-ui, sans-serif",
+        "border_radius": "8px",
+        "card_style": "bordered"
+      }
+    },
+    {
+      "id": "warm-paper",
+      "name": "Warm Paper",
+      "category": "Minimal",
+      "source": "generated",
+      "tags": [
+        "Minimal",
+        "Light",
+        "Editorial",
+        "Generated"
+      ],
+      "description": "Tactile handmade cotton paper with espresso ink, Newsreader editorial headlines, and burnt sienna accents.",
+      "font_pairing": "Newsreader + Inter",
+      "google_fonts_url": "https://fonts.googleapis.com/css2?family=Newsreader%3Aopsz%2Cwght%406..72%2C500%3B6..72%2C600%3B6..72%2C700&family=Inter%3Awght%40400%3B500%3B600&family=JetBrains+Mono%3Awght%40400%3B500&display=swap",
+      "color_swatches": [
+        "#F6F1E7",
+        "#FCF9F2",
+        "#2B241E",
+        "#9A3412"
+      ],
+      "layout_compatibility": [
+        "single-page-sticky",
+        "split-sidebar",
+        "editorial-grid"
+      ],
+      "card_style": "bordered",
+      "css_file": "themes/warm-paper.css",
+      "defaults": {
+        "primary_color": "#9A3412",
+        "background_color": "#F6F1E7",
+        "surface_color": "#FCF9F2",
+        "text_color": "#2B241E",
+        "font_heading": "'Newsreader', Georgia, serif",
+        "font_body": "'Inter', system-ui, sans-serif",
+        "border_radius": "8px",
+        "card_style": "bordered"
+      }
+    },
+    {
+      "id": "obsidian-noir",
+      "name": "Obsidian Noir",
+      "category": "Dark",
+      "source": "ui-ux-pro-max",
+      "tags": [
+        "Dark",
+        "Atmospheric",
+        "Minimal",
+        "Generated"
+      ],
+      "description": "True charcoal dark mode engineered for crisp WCAG contrast, elevated graphite cards, and warm champagne-gold accents.",
+      "font_pairing": "Plus Jakarta Sans + Inter",
+      "google_fonts_url": "https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans%3Awght%40500%3B600%3B700%3B800&family=Inter%3Awght%40400%3B500%3B600&family=JetBrains+Mono%3Awght%40400%3B500&display=swap",
+      "color_swatches": [
+        "#0D0F12",
+        "#151921",
+        "#F3F4F6",
+        "#E5A93C"
+      ],
+      "layout_compatibility": [
+        "single-page-sticky",
+        "split-sidebar",
+        "editorial-grid"
+      ],
+      "card_style": "bordered",
+      "css_file": "themes/obsidian-noir.css",
+      "defaults": {
+        "primary_color": "#E5A93C",
+        "background_color": "#0D0F12",
+        "surface_color": "#151921",
+        "text_color": "#F3F4F6",
+        "font_heading": "'Plus Jakarta Sans', system-ui, sans-serif",
+        "font_body": "'Inter', system-ui, sans-serif",
+        "border_radius": "12px",
+        "card_style": "bordered"
+      }
+    },
+    {
+      "id": "terminal-green",
+      "name": "Terminal Green",
+      "category": "Dark",
+      "source": "ui-ux-pro-max",
+      "tags": [
+        "Dark",
+        "Developer",
+        "Terminal",
+        "Generated"
+      ],
+      "description": "Sharp phosphor-inspired developer terminal aesthetic with crisp monospace hierarchy, fine grid rules, and restrained emerald signal accents.",
+      "font_pairing": "JetBrains Mono + IBM Plex Sans",
+      "google_fonts_url": "https://fonts.googleapis.com/css2?family=JetBrains+Mono%3Awght%40400%3B500%3B600%3B700&family=IBM+Plex+Sans%3Awght%40400%3B500%3B600&display=swap",
+      "color_swatches": [
+        "#0A0F0D",
+        "#101815",
+        "#E6F4EC",
+        "#22C55E"
+      ],
+      "layout_compatibility": [
+        "single-page-sticky",
+        "split-sidebar",
+        "editorial-grid"
+      ],
+      "card_style": "bordered",
+      "css_file": "themes/terminal-green.css",
+      "defaults": {
+        "primary_color": "#22C55E",
+        "background_color": "#0A0F0D",
+        "surface_color": "#101815",
+        "text_color": "#E6F4EC",
+        "font_heading": "'JetBrains Mono', monospace",
+        "font_body": "'IBM Plex Sans', system-ui, sans-serif",
+        "border_radius": "4px",
+        "card_style": "bordered"
+      }
+    },
+    {
+      "id": "neo-brutalist",
+      "name": "Neo-Brutalist",
+      "category": "Bold",
+      "source": "ui-ux-pro-max",
+      "tags": [
+        "Bold",
+        "Light",
+        "Brutalist",
+        "Generated"
+      ],
+      "description": "Unapologetic graphic impact with crisp 2px ink borders, hard offset shadows, saffron accents, and heavy geometric display type.",
+      "font_pairing": "Syne + Space Grotesk",
+      "google_fonts_url": "https://fonts.googleapis.com/css2?family=Syne%3Awght%40600%3B700%3B800&family=Space+Grotesk%3Awght%40400%3B500%3B600%3B700&family=JetBrains+Mono%3Awght%40500&display=swap",
+      "color_swatches": [
+        "#FAF7F0",
+        "#FFFFFF",
+        "#111111",
+        "#FFCC00"
+      ],
+      "layout_compatibility": [
+        "single-page-sticky",
+        "split-sidebar",
+        "editorial-grid"
+      ],
+      "card_style": "bordered",
+      "css_file": "themes/neo-brutalist.css",
+      "defaults": {
+        "primary_color": "#FFCC00",
+        "background_color": "#FAF7F0",
+        "surface_color": "#FFFFFF",
+        "text_color": "#111111",
+        "font_heading": "'Syne', system-ui, sans-serif",
+        "font_body": "'Space Grotesk', system-ui, sans-serif",
+        "border_radius": "0px",
+        "card_style": "bordered"
+      }
+    },
+    {
+      "id": "frosted-aurora",
+      "name": "Frosted Glass",
+      "category": "Dark",
+      "source": "ui-ux-pro-max",
+      "tags": [
+        "Dark",
+        "Glassmorphism",
+        "Tech",
+        "Generated"
+      ],
+      "description": "Deep midnight-ocean backdrop with frosted translucent surfaces, subtle icy hairline borders, and disciplined sky-cyan focus accents.",
+      "font_pairing": "Outfit + Inter",
+      "google_fonts_url": "https://fonts.googleapis.com/css2?family=Outfit%3Awght%40500%3B600%3B700&family=Inter%3Awght%40400%3B500%3B600&family=JetBrains+Mono%3Awght%40400%3B500&display=swap",
+      "color_swatches": [
+        "#0B1324",
+        "#1C2942",
+        "#F1F5F9",
+        "#38BDF8"
+      ],
+      "layout_compatibility": [
+        "single-page-sticky",
+        "split-sidebar",
+        "editorial-grid"
+      ],
+      "card_style": "glass",
+      "css_file": "themes/frosted-aurora.css",
+      "defaults": {
+        "primary_color": "#38BDF8",
+        "background_color": "#0B1324",
+        "surface_color": "#1C2942",
+        "text_color": "#F1F5F9",
+        "font_heading": "'Outfit', system-ui, sans-serif",
+        "font_body": "'Inter', system-ui, sans-serif",
+        "border_radius": "16px",
+        "card_style": "glass"
+      }
+    },
+    {
+      "id": "classic-resume",
+      "name": "Classic Resume",
+      "category": "Minimal",
+      "source": "ui-ux-pro-max",
+      "tags": [
+        "Minimal",
+        "Light",
+        "Resume",
+        "Generated"
+      ],
+      "description": "Timeless executive CV layout on crisp white paper with authoritative navy headings, refined serif titles, and print-ready structure.",
+      "font_pairing": "Libre Baskerville + Source Sans 3",
+      "google_fonts_url": "https://fonts.googleapis.com/css2?family=Libre+Baskerville%3Awght%40400%3B700&family=Source+Sans+3%3Awght%40400%3B500%3B600%3B700&family=IBM+Plex+Mono%3Awght%40400%3B500&display=swap",
+      "color_swatches": [
+        "#FFFFFF",
+        "#F9FAFB",
+        "#111827",
+        "#1E3A5F"
+      ],
+      "layout_compatibility": [
+        "single-page-sticky",
+        "split-sidebar",
+        "editorial-grid"
+      ],
+      "card_style": "flat",
+      "css_file": "themes/classic-resume.css",
+      "defaults": {
+        "primary_color": "#1E3A5F",
+        "background_color": "#FFFFFF",
+        "surface_color": "#F9FAFB",
+        "text_color": "#111827",
+        "font_heading": "'Libre Baskerville', Georgia, serif",
+        "font_body": "'Source Sans 3', system-ui, sans-serif",
+        "border_radius": "4px",
+        "card_style": "flat"
+      }
+    },
+    {
+      "id": "high-contrast-tech",
+      "name": "High-Contrast Tech",
+      "category": "Bold",
+      "source": "ui-ux-pro-max",
+      "tags": [
+        "Bold",
+        "Dark",
+        "Tech",
+        "Generated"
+      ],
+      "description": "Stark black-and-white contrast engineered for product launches and systems architects, punctuated by a single signal-vermilion accent.",
+      "font_pairing": "Space Grotesk + JetBrains Mono",
+      "google_fonts_url": "https://fonts.googleapis.com/css2?family=Space+Grotesk%3Awght%40500%3B600%3B700&family=Inter%3Awght%40400%3B500%3B600&family=JetBrains+Mono%3Awght%40400%3B500%3B600&display=swap",
+      "color_swatches": [
+        "#09090B",
+        "#121215",
+        "#FAFAFA",
+        "#EF4444"
+      ],
+      "layout_compatibility": [
+        "single-page-sticky",
+        "split-sidebar",
+        "editorial-grid"
+      ],
+      "card_style": "bordered",
+      "css_file": "themes/high-contrast-tech.css",
+      "defaults": {
+        "primary_color": "#EF4444",
+        "background_color": "#09090B",
+        "surface_color": "#121215",
+        "text_color": "#FAFAFA",
+        "font_heading": "'Space Grotesk', system-ui, sans-serif",
+        "font_body": "'Inter', system-ui, sans-serif",
+        "border_radius": "2px",
+        "card_style": "bordered"
+      }
+    },
+    {
+      "id": "soft-pastel",
+      "name": "Soft Pastel",
+      "category": "Light",
+      "source": "ui-ux-pro-max",
+      "tags": [
+        "Light",
+        "Pastel",
+        "Soft",
+        "Generated"
+      ],
+      "description": "Calm mist-lavender canvas with gentle rounded cards, dusty-indigo highlights, and approachable geometric typography.",
+      "font_pairing": "Outfit + Inter",
+      "google_fonts_url": "https://fonts.googleapis.com/css2?family=Outfit%3Awght%40500%3B600%3B700&family=Inter%3Awght%40400%3B500%3B600&family=IBM+Plex+Mono%3Awght%40400%3B500&display=swap",
+      "color_swatches": [
+        "#F7F6FB",
+        "#FFFFFF",
+        "#232136",
+        "#5B5EA6"
+      ],
+      "layout_compatibility": [
+        "single-page-sticky",
+        "split-sidebar",
+        "editorial-grid"
+      ],
+      "card_style": "elevated",
+      "css_file": "themes/soft-pastel.css",
+      "defaults": {
+        "primary_color": "#5B5EA6",
+        "background_color": "#F7F6FB",
+        "surface_color": "#FFFFFF",
+        "text_color": "#232136",
+        "font_heading": "'Outfit', system-ui, sans-serif",
+        "font_body": "'Inter', system-ui, sans-serif",
+        "border_radius": "16px",
+        "card_style": "elevated"
+      }
+    },
+    {
+      "id": "nordic-mist",
+      "name": "Nordic Mist",
+      "category": "Minimal",
+      "source": "generated",
+      "tags": [
+        "Minimal",
+        "Light",
+        "Clean",
+        "Generated"
+      ],
+      "description": "Cool Scandinavian restraint with mist-gray backdrops, crisp white surfaces, and balanced slate-blue utility accents.",
+      "font_pairing": "Manrope + Inter",
+      "google_fonts_url": "https://fonts.googleapis.com/css2?family=Manrope%3Awght%40500%3B600%3B700%3B800&family=Inter%3Awght%40400%3B500%3B600&family=JetBrains+Mono%3Awght%40400%3B500&display=swap",
+      "color_swatches": [
+        "#F1F4F8",
+        "#FFFFFF",
+        "#1E293B",
+        "#2563EB"
+      ],
+      "layout_compatibility": [
+        "single-page-sticky",
+        "split-sidebar",
+        "editorial-grid"
+      ],
+      "card_style": "elevated",
+      "css_file": "themes/nordic-mist.css",
+      "defaults": {
+        "primary_color": "#2563EB",
+        "background_color": "#F1F4F8",
+        "surface_color": "#FFFFFF",
+        "text_color": "#1E293B",
+        "font_heading": "'Manrope', system-ui, sans-serif",
+        "font_body": "'Inter', system-ui, sans-serif",
+        "border_radius": "12px",
+        "card_style": "elevated"
+      }
+    },
+    {
+      "id": "editorial-press",
+      "name": "Editorial Press",
+      "category": "Editorial",
+      "source": "generated",
+      "tags": [
+        "Editorial",
+        "Light",
+        "Magazine",
+        "Generated"
+      ],
+      "description": "Broadsheet newspaper authority with high-contrast Playfair Display headlines, ink rules, and classic crimson kicker markers.",
+      "font_pairing": "Playfair Display + Inter",
+      "google_fonts_url": "https://fonts.googleapis.com/css2?family=Playfair+Display%3Awght%40600%3B700%3B800&family=Inter%3Awght%40400%3B500%3B600&family=IBM+Plex+Mono%3Awght%40400%3B500&display=swap",
+      "color_swatches": [
+        "#F9F8F4",
+        "#FFFFFF",
+        "#111827",
+        "#B91C1C"
+      ],
+      "layout_compatibility": [
+        "single-page-sticky",
+        "split-sidebar",
+        "editorial-grid"
+      ],
+      "card_style": "flat",
+      "css_file": "themes/editorial-press.css",
+      "defaults": {
+        "primary_color": "#B91C1C",
+        "background_color": "#F9F8F4",
+        "surface_color": "#FFFFFF",
+        "text_color": "#111827",
+        "font_heading": "'Playfair Display', Georgia, serif",
+        "font_body": "'Inter', system-ui, sans-serif",
+        "border_radius": "0px",
+        "card_style": "flat"
+      }
+    }
+  ]
+}

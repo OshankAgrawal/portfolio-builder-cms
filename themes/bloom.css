@@ -1,0 +1,28 @@
+/* Theme: Bloom (bloom)
+ * Category: Light | Source: hallmark
+ * Font pairing: Cormorant Garamond + Inter
+ */
+:root {
+  --bg: #FAF5F6;
+  --surface: #FFFFFF;
+  --surface-2: #F2E9EC;
+  --border: #E4D6DC;
+  --border-strong: #CFB9C2;
+  --text: #251A20;
+  --muted: #635059;
+  --accent: #8C3B5E;
+  --accent-soft: #F4E4EB;
+  --accent-fg: #FFFFFF;
+  --font-heading: 'Cormorant Garamond', Georgia, serif;
+  --font-body: 'Inter', system-ui, sans-serif;
+  --font-mono: 'IBM Plex Mono', monospace;
+  --radius-card: 12px;
+  --radius-btn: 999px;
+  --radius-badge: 999px;
+  --shadow-card: none;
+  --heading-weight: 600;
+  --heading-tracking: -0.015em;
+  --section-gap: 5.25rem;
+  --bg-pattern: none;
+  --bg-size: cover;
+}

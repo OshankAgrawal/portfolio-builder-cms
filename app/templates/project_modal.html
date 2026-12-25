@@ -1,0 +1,21 @@
+<dialog id="project-modal" class="preview-modal" aria-labelledby="modal-title" aria-describedby="modal-summary">
+  <div class="modal-inner">
+    <div class="modal-head">
+      <p class="kicker" id="modal-meta"></p>
+      <button type="button" class="modal-close" data-modal-close aria-label="Close preview">{{icon('close')}}</button>
+    </div>
+    <div class="modal-thumb">
+      <img id="modal-img" src="" alt="" width="420" height="190">
+    </div>
+    <h2 id="modal-title"></h2>
+    <p id="modal-summary" class="modal-summary"></p>
+    <p id="modal-problem" class="modal-problem"></p>
+    <div id="modal-tags" class="tags modal-tags"></div>
+    <div class="modal-actions">
+      <a id="modal-full-link" class="btn primary" href="#">Read Full Case Study {{icon('arrow')}}</a>
+      <a id="modal-demo-link" class="btn outline" href="#" hidden>Live Demo {{icon('out')}}</a>
+      <a id="modal-repo-link" class="btn outline" href="#" hidden>{{icon('github')}} GitHub {{icon('out')}}</a>
+      <button type="button" class="btn outline" data-modal-close>Close</button>
+    </div>
+  </div>
+</dialog>

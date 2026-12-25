@@ -1,0 +1,28 @@
+/* Theme: Coral (coral)
+ * Category: Light | Source: hallmark
+ * Font pairing: Fraunces + Plus Jakarta Sans
+ */
+:root {
+  --bg: #FFF9F5;
+  --surface: #FFFFFF;
+  --surface-2: #FDEEE6;
+  --border: #F2DACD;
+  --border-strong: #E3BFA9;
+  --text: #231815;
+  --muted: #664E46;
+  --accent: #C84B31;
+  --accent-soft: #FDE8E2;
+  --accent-fg: #FFFFFF;
+  --font-heading: 'Fraunces', Georgia, serif;
+  --font-body: 'Plus Jakarta Sans', system-ui, sans-serif;
+  --font-mono: 'JetBrains Mono', monospace;
+  --radius-card: 14px;
+  --radius-btn: 10px;
+  --radius-badge: 999px;
+  --shadow-card: 0 8px 24px rgba(35, 24, 21, 0.06);
+  --heading-weight: 600;
+  --heading-tracking: -0.025em;
+  --section-gap: 5rem;
+  --bg-pattern: none;
+  --bg-size: cover;
+}

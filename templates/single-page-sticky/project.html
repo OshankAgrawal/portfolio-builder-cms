@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Project Case Study</title>
+  <link rel="stylesheet" href="./base.css">
+  <link rel="stylesheet" href="./layout.css">
+  <link id="active-theme-css" rel="stylesheet" href="./themes/warm-paper.css">
+  <script defer src="./content-loader.js"></script>
+</head>
+<body data-layout-template="single-page-sticky" data-page="project" data-card-style="bordered">
+  <header class="sticky-header">
+    <div class="wrap sticky-bar">
+      <a class="brand" href="./index.html" data-bind="brand_name">Portfolio</a>
+      <nav class="pf-nav" aria-label="Navigation">
+        <a href="./index.html">← Back to Portfolio</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap" id="pf-project-detail"></main>
+
+  <footer class="pf-footer">
+    <div class="wrap pf-footer-inner">
+      <span data-bind="copyright">© 2026</span>
+      <div data-slot="socials"></div>
+    </div>
+  </footer>
+</body>
+</html>

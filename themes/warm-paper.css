@@ -1,0 +1,28 @@
+/* Theme: Warm Paper (warm-paper)
+ * Category: Minimal | Source: generated
+ * Font pairing: Newsreader + Inter
+ */
+:root {
+  --bg: #F6F1E7;
+  --surface: #FCF9F2;
+  --surface-2: #ECE5D7;
+  --border: #DDD3C2;
+  --border-strong: #C4B7A0;
+  --text: #2B241E;
+  --muted: #665B50;
+  --accent: #9A3412;
+  --accent-soft: #F4E4DB;
+  --accent-fg: #FFFFFF;
+  --font-heading: 'Newsreader', Georgia, serif;
+  --font-body: 'Inter', system-ui, sans-serif;
+  --font-mono: 'JetBrains Mono', monospace;
+  --radius-card: 8px;
+  --radius-btn: 6px;
+  --radius-badge: 999px;
+  --shadow-card: none;
+  --heading-weight: 600;
+  --heading-tracking: -0.02em;
+  --section-gap: 5rem;
+  --bg-pattern: none;
+  --bg-size: cover;
+}

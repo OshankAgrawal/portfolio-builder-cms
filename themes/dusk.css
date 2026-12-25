@@ -1,0 +1,28 @@
+/* Theme: Dusk (dusk)
+ * Category: Dark | Source: hallmark
+ * Font pairing: Instrument Serif + Inter
+ */
+:root {
+  --bg: #12151C;
+  --surface: #191E28;
+  --surface-2: #212836;
+  --border: #2C3547;
+  --border-strong: #3F4B63;
+  --text: #ECE9E2;
+  --muted: #9CA6B8;
+  --accent: #E2A856;
+  --accent-soft: rgba(226, 168, 86, 0.14);
+  --accent-fg: #12151C;
+  --font-heading: 'Instrument Serif', Georgia, serif;
+  --font-body: 'Inter', system-ui, sans-serif;
+  --font-mono: 'JetBrains Mono', monospace;
+  --radius-card: 8px;
+  --radius-btn: 6px;
+  --radius-badge: 4px;
+  --shadow-card: none;
+  --heading-weight: 400;
+  --heading-tracking: -0.015em;
+  --section-gap: 5.5rem;
+  --bg-pattern: none;
+  --bg-size: cover;
+}

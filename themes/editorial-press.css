@@ -1,0 +1,28 @@
+/* Theme: Editorial Press (editorial-press)
+ * Category: Editorial | Source: generated
+ * Font pairing: Playfair Display + Inter
+ */
+:root {
+  --bg: #F9F8F4;
+  --surface: #FFFFFF;
+  --surface-2: #F0EEE7;
+  --border: #D4D1C7;
+  --border-strong: #111827;
+  --text: #111827;
+  --muted: #4B5563;
+  --accent: #B91C1C;
+  --accent-soft: #FDECEC;
+  --accent-fg: #FFFFFF;
+  --font-heading: 'Playfair Display', Georgia, serif;
+  --font-body: 'Inter', system-ui, sans-serif;
+  --font-mono: 'IBM Plex Mono', monospace;
+  --radius-card: 0px;
+  --radius-btn: 2px;
+  --radius-badge: 2px;
+  --shadow-card: none;
+  --heading-weight: 700;
+  --heading-tracking: -0.02em;
+  --section-gap: 5rem;
+  --bg-pattern: none;
+  --bg-size: cover;
+}

@@ -1,0 +1,28 @@
+/* Theme: High-Contrast Tech (high-contrast-tech)
+ * Category: Bold | Source: ui-ux-pro-max
+ * Font pairing: Space Grotesk + JetBrains Mono
+ */
+:root {
+  --bg: #09090B;
+  --surface: #121215;
+  --surface-2: #1C1C21;
+  --border: #2E2E35;
+  --border-strong: #52525B;
+  --text: #FAFAFA;
+  --muted: #A1A1AA;
+  --accent: #EF4444;
+  --accent-soft: rgba(239, 68, 68, 0.14);
+  --accent-fg: #FFFFFF;
+  --font-heading: 'Space Grotesk', system-ui, sans-serif;
+  --font-body: 'Inter', system-ui, sans-serif;
+  --font-mono: 'JetBrains Mono', monospace;
+  --radius-card: 2px;
+  --radius-btn: 2px;
+  --radius-badge: 2px;
+  --shadow-card: none;
+  --heading-weight: 700;
+  --heading-tracking: -0.035em;
+  --section-gap: 5rem;
+  --bg-pattern: none;
+  --bg-size: cover;
+}

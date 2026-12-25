@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Portfolio</title>
+  <link rel="stylesheet" href="./base.css">
+  <link rel="stylesheet" href="./layout.css">
+  <link id="active-theme-css" rel="stylesheet" href="./themes/warm-paper.css">
+  <script defer src="./content-loader.js"></script>
+</head>
+<body data-layout-template="split-sidebar" data-card-style="bordered">
+  <a class="skip-link" href="#pf-sections">Skip to content</a>
+
+  <div class="split-mobile-bar">
+    <a class="brand" href="#hero" data-bind="brand_name">Portfolio</a>
+    <button id="menu-toggle" class="menu-btn" type="button" aria-controls="pf-nav" aria-expanded="false" aria-label="Toggle navigation">
+      <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+    </button>
+  </div>
+
+  <div class="split-shell">
+    <aside class="split-sidebar" aria-label="Profile sidebar">
+      <div class="sidebar-inner">
+        <div id="sidebar-portrait" class="sidebar-portrait"></div>
+        <h2 class="sidebar-name" data-bind="full_name">Your Name</h2>
+        <p class="sidebar-headline" data-bind="headline">Software Engineer</p>
+        <p class="sidebar-location muted" data-bind="location"></p>
+        <nav id="pf-nav" class="pf-nav sidebar-nav" data-slot="nav" aria-label="Section navigation"></nav>
+        <div class="sidebar-bottom">
+          <div data-slot="socials"></div>
+          <p class="sidebar-copy muted" data-bind="copyright">© 2026</p>
+        </div>
+      </div>
+    </aside>
+
+    <main class="split-main">
+      <div class="split-content" id="pf-sections"></div>
+    </main>
+  </div>
+</body>
+</html>

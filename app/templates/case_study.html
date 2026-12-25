@@ -1,0 +1,67 @@
+{% extends "base.html" %}
+{% block main %}
+<div class="wrap narrow case-study">
+  <div class="case-topbar">
+    <a class="text-link" href="/#projects">{{icon('left')}} Back to Portfolio</a>
+    <a class="text-link muted-link" href="/projects">All Projects</a>
+  </div>
+  <article>
+    {% if project.review %}<p class="draft-note">Local draft · Disclosure review pending</p>{% endif %}
+    <p class="kicker">{{project.category}} · {{project.status}}</p>
+    <h1>{{title}}</h1>
+    <p class="lead">{{description}}</p>
+    {{tags(project)}}
+
+    <div class="case-preview">
+      <img src="{{project.image}}" alt="" width="420" height="190">
+    </div>
+
+    <div class="prose">
+      <h2>The problem</h2>
+      <p>{{project.problem}}</p>
+      <h2>My contribution</h2>
+      <p>{{project.work}}</p>
+      <h2>How it works</h2>
+      <div class="terminal-box" aria-label="Workflow steps">
+        <div class="terminal-bar"><small>pipeline.flow</small></div>
+        <ol class="flow">{% for step in project.flow %}<li>{{step}}</li>{% endfor %}</ol>
+      </div>
+      <h2>Results and limitations</h2>
+      {% if project.slug == 'ai-real-eye' %}
+      {% set run = profile.image_test %}
+      <figure class="evaluation">
+        <figcaption>Recorded CNN evaluation · {{run.revision}}</figcaption>
+        <strong>{{'%.2f'|format(100 * run.correct / run.total)}}% test accuracy</strong>
+        <p>{{'{:,}'.format(run.correct)}} correct predictions out of {{'{:,}'.format(run.total)}} images, split evenly
+          between real and generated images.</p>
+        <p>Training set: {{'{:,}'.format(run.training)}} · Validation set: {{'{:,}'.format(run.validation)}}</p>
+      </figure>
+      {% endif %}
+      <p>{{project.result}}</p>
+      <h2>Next steps</h2>
+      <p>{{project.next_step}}</p>
+    </div>
+
+    {% if project.repo or project.demo %}
+    <div class="actions">
+      {% if project.demo %}<a class="btn primary" href="{{project.demo}}">Live Demo {{icon('out')}}</a>{% endif %}
+      {% if project.repo %}<a class="btn {{'outline' if project.demo else 'primary'}}"
+        href="{{project.repo}}">{{icon('github')}} View on GitHub {{icon('out')}}</a>{% endif %}
+    </div>
+    {% endif %}
+  </article>
+
+  {% if prev_project and next_project %}
+  <nav class="case-nav" aria-label="Project navigation">
+    <a class="case-nav-link prev" href="/projects/{{prev_project.slug}}">
+      <span>{{icon('left')}} Previous project</span>
+      <strong>{{prev_project.title}}</strong>
+    </a>
+    <a class="case-nav-link next" href="/projects/{{next_project.slug}}">
+      <span>Next project {{icon('arrow')}}</span>
+      <strong>{{next_project.title}}</strong>
+    </a>
+  </nav>
+  {% endif %}
+</div>
+{% endblock %}

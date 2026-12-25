@@ -1,0 +1,26 @@
+<form class="contact-form" action="/api/v1/contact" method="post">
+  {% for name,label,type,min,max in [('name','Name','text',2,80),('email','Email','email',3,254),('subject','Subject
+  (optional)','text',1,120),('message','Message','textarea',10,5000)] %}
+  <label>{{label}}
+    {% if type=='textarea' %}<textarea rows="5" {% else %}<input type="{{type}}" {% endif %} name="{{name}}"
+      minlength="{{min}}" maxlength="{{max}}" {% if name!='subject' %}required{% endif %}
+      aria-describedby="{{name}}-error">{% if type=='textarea' %}</textarea>{% endif %}<span
+      id="{{name}}-error"></span></label>
+  {% endfor %}
+  <input hidden name="website" autocomplete="off" tabindex="-1" aria-label="Leave blank">
+  <p class="form-note retention-note">I store your message and contact details so I can reply. The retention period is
+    {{retention_days}} days.</p>
+  <p class="form-note static-note">Messages submitted here are delivered directly by email when a form endpoint is
+    configured, or you can use the quick links below.</p>
+  <button class="btn primary" disabled>Send message {{icon('arrow')}}</button>
+  <div class="static-fallback" aria-label="Direct contact options">
+    <a class="btn outline" href="{{profile.linkedin}}" target="_blank" rel="noopener noreferrer">{{icon('linkedin')}}
+      LinkedIn</a>
+    <a class="btn outline" href="{{profile.github}}" target="_blank" rel="noopener noreferrer">{{icon('github')}}
+      GitHub</a>
+    <a class="btn outline" href="mailto:{{profile.email}}">{{icon('mail')}} Email</a>
+  </div>
+  <noscript>Enable JavaScript to send this form or contact me on <a class="text-link"
+      href="{{profile.linkedin}}">LinkedIn</a>.</noscript>
+  <div role="status"></div>
+</form>

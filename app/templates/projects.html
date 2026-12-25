@@ -1,0 +1,18 @@
+{% extends "base.html" %}
+{% block main %}
+<div class="wrap narrow wide">
+  <a class="text-link back-link" href="/#projects">{{icon('left')}} Back to Portfolio</a>
+  <header class="page-head">
+    <p class="kicker">Complete Index</p>
+    <h1>All Projects<span>.</span></h1>
+    <p class="lead">Select any project for a quick overview, then open the full case study for architecture, results,
+      and next steps.</p>
+  </header>
+  <div class="project-grid">
+    {% for p in projects %}
+    {{project_card(p, 'h2')}}
+    {% endfor %}
+  </div>
+</div>
+{% endblock %}
+{% block modals %}{% include 'project_modal.html' %}{% endblock %}

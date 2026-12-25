@@ -1,0 +1,28 @@
+/* Theme: Classic Resume (classic-resume)
+ * Category: Minimal | Source: ui-ux-pro-max
+ * Font pairing: Libre Baskerville + Source Sans 3
+ */
+:root {
+  --bg: #FFFFFF;
+  --surface: #F9FAFB;
+  --surface-2: #F1F5F9;
+  --border: #D1D5DB;
+  --border-strong: #9CA3AF;
+  --text: #111827;
+  --muted: #4B5563;
+  --accent: #1E3A5F;
+  --accent-soft: #E8EEF5;
+  --accent-fg: #FFFFFF;
+  --font-heading: 'Libre Baskerville', Georgia, serif;
+  --font-body: 'Source Sans 3', system-ui, sans-serif;
+  --font-mono: 'IBM Plex Mono', monospace;
+  --radius-card: 4px;
+  --radius-btn: 4px;
+  --radius-badge: 4px;
+  --shadow-card: none;
+  --heading-weight: 700;
+  --heading-tracking: -0.015em;
+  --section-gap: 4.25rem;
+  --bg-pattern: none;
+  --bg-size: cover;
+}

@@ -1,0 +1,232 @@
+{
+  "profile": {
+    "brand_name": "Your Name",
+    "full_name": "Your Name",
+    "headline": "Software Engineer",
+    "location": "Your City, Country",
+    "availability_badge": "Software Engineer · Open to Opportunities",
+    "tagline": "Write a concise one-sentence introduction about what you build and enjoy working on.",
+    "portrait_image": "/static/avatar-placeholder.svg",
+    "portrait_alt": "Profile portrait",
+    "resume_url": "",
+    "meta_description": "Personal portfolio showcasing projects, skills, experience, and credentials.",
+    "projects_meta_description": "Explore selected projects, technical details, and links.",
+    "facts": [
+      {
+        "label": "Current role",
+        "value": "Software Engineer"
+      },
+      {
+        "label": "Education",
+        "value": "B.Tech / B.Sc, 2026"
+      },
+      {
+        "label": "Focus",
+        "value": "Web & AI Applications"
+      },
+      {
+        "label": "Core stack",
+        "value": "Python · JavaScript · SQL"
+      }
+    ]
+  },
+  "socials": {
+    "github": "https://github.com/your-username",
+    "linkedin": "https://www.linkedin.com/in/your-username/",
+    "email": "you@example.com",
+    "twitter": ""
+  },
+  "about": {
+    "kicker": "Background",
+    "heading": "About me",
+    "subtitle": "A short summary of your background and engineering interests.",
+    "blocks": [
+      {
+        "heading": "What I build",
+        "body": "Share a few sentences about your favorite projects, technologies, and the kinds of problems you enjoy solving."
+      },
+      {
+        "heading": "Where I’m headed",
+        "body": "Describe the roles, domains, or technical skills you are excited to grow into next."
+      }
+    ]
+  },
+  "skills": [
+    {
+      "category": "Programming Languages",
+      "items": "Python · JavaScript · SQL"
+    },
+    {
+      "category": "Frameworks & Tools",
+      "items": "FastAPI · React · Git · Docker"
+    }
+  ],
+  "education": [
+    {
+      "degree": "Your Degree Title",
+      "details": [
+        "Your University / College Name",
+        "2022 – 2026 · GPA / Percentage"
+      ]
+    }
+  ],
+  "experience": [
+    {
+      "role": "Job Title / Internship",
+      "period": "Company Name, City · Start – End Date",
+      "description": "Summarize what you built, improved, or learned in this role."
+    }
+  ],
+  "projects": [
+    {
+      "id": "sample-project",
+      "slug": "sample-project",
+      "title": "Sample Project",
+      "category": "Web Development",
+      "status": "Completed",
+      "short_description": "A short summary shown on your portfolio card and preview popup.",
+      "problem": "Describe the problem this project solves.",
+      "contribution": "Explain what you personally designed, built, and tested.",
+      "workflow": [
+        "Input",
+        "Processing",
+        "API / Logic",
+        "Output"
+      ],
+      "results": "Share measurable outcomes, lessons learned, or known limitations.",
+      "next_steps": "What would you improve or add next?",
+      "tech_stack": [
+        "Python",
+        "FastAPI",
+        "HTML/CSS"
+      ],
+      "image": "/static/project-placeholder.svg",
+      "github_url": "https://github.com/your-username/sample-project",
+      "live_url": "",
+      "featured": true,
+      "review": false
+    }
+  ],
+  "image_evaluation": {},
+  "achievements": [
+    {
+      "title": "Sample Achievement",
+      "description": "Add a competition rank, award, publication, or academic milestone.",
+      "links": []
+    }
+  ],
+  "coding_profiles": [
+    {
+      "platform": "GitHub",
+      "handle": "your-username",
+      "url": "https://github.com/your-username"
+    }
+  ],
+  "certifications": [
+    {
+      "title": "Sample Certification",
+      "issuer": "Issuer Name · 2026",
+      "url": ""
+    }
+  ],
+  "learning_resources": [
+    {
+      "title": "Learning Notes",
+      "kind": "Open Resource",
+      "description": "Link any tutorials, study notes, or practice repositories you want to share.",
+      "url": "https://github.com/your-username"
+    }
+  ],
+  "currently_exploring": "Topics or technologies you are actively learning right now.",
+  "hidden_sections": [],
+  "custom_sections": [],
+  "contact": {
+    "kicker": "Get in Touch",
+    "heading": "Contact Me",
+    "description": "Interested in collaborating or have a role in mind? Send a message below."
+  },
+  "footer": {
+    "copyright": "© 2026 Your Name"
+  },
+  "theme": {
+    "active_theme_id": "warm-paper",
+    "layout_template": "single-page-sticky",
+    "overrides": {
+      "primary_color": "",
+      "background_color": "",
+      "surface_color": "",
+      "text_color": "",
+      "font_heading": "",
+      "font_body": "",
+      "border_radius": "",
+      "card_style": ""
+    }
+  },
+  "layout": {
+    "sections": [
+      {
+        "id": "hero",
+        "label": "Hero",
+        "enabled": true,
+        "alignment": "left",
+        "columns": 2
+      },
+      {
+        "id": "about",
+        "label": "About",
+        "enabled": true,
+        "alignment": "left",
+        "columns": 2
+      },
+      {
+        "id": "skills",
+        "label": "Skills & Education",
+        "enabled": true,
+        "alignment": "left",
+        "columns": 2
+      },
+      {
+        "id": "experience",
+        "label": "Experience",
+        "enabled": true,
+        "alignment": "left",
+        "columns": 1
+      },
+      {
+        "id": "projects",
+        "label": "Projects",
+        "enabled": true,
+        "alignment": "left",
+        "columns": 2
+      },
+      {
+        "id": "achievements",
+        "label": "Achievements",
+        "enabled": true,
+        "alignment": "left",
+        "columns": 3
+      },
+      {
+        "id": "certifications",
+        "label": "Certifications",
+        "enabled": true,
+        "alignment": "left",
+        "columns": 2
+      },
+      {
+        "id": "learning",
+        "label": "Learning & Resources",
+        "enabled": true,
+        "alignment": "left",
+        "columns": 3
+      },
+      {
+        "id": "contact",
+        "label": "Contact",
+        "enabled": true,
+        "alignment": "left",
+        "columns": 2
+      }
+    ]
+  }
+}

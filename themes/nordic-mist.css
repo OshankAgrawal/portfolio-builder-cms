@@ -1,0 +1,28 @@
+/* Theme: Nordic Mist (nordic-mist)
+ * Category: Minimal | Source: generated
+ * Font pairing: Manrope + Inter
+ */
+:root {
+  --bg: #F1F4F8;
+  --surface: #FFFFFF;
+  --surface-2: #E7ECF2;
+  --border: #D8E0EA;
+  --border-strong: #BFCBD9;
+  --text: #1E293B;
+  --muted: #516278;
+  --accent: #2563EB;
+  --accent-soft: #E6EFFD;
+  --accent-fg: #FFFFFF;
+  --font-heading: 'Manrope', system-ui, sans-serif;
+  --font-body: 'Inter', system-ui, sans-serif;
+  --font-mono: 'JetBrains Mono', monospace;
+  --radius-card: 12px;
+  --radius-btn: 8px;
+  --radius-badge: 999px;
+  --shadow-card: 0 4px 14px rgba(30, 41, 59, 0.05);
+  --heading-weight: 700;
+  --heading-tracking: -0.025em;
+  --section-gap: 5rem;
+  --bg-pattern: none;
+  --bg-size: cover;
+}

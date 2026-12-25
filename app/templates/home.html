@@ -1,0 +1,256 @@
+{% extends "base.html" %}
+{% block main %}
+<div class="wrap">
+  <section id="hero" class="hero scroll-section" aria-label="Introduction">
+    <div class="field" aria-hidden="true"><canvas></canvas></div>
+    <div class="hero-layout">
+      <div class="intro">
+        <p class="kicker">{{profile.profile_data.availability_badge}}</p>
+        <h1>{{profile.profile_data.full_name}}<span>.</span></h1>
+        <p class="hero-sub">{{profile.profile_data.tagline}}</p>
+        <div class="actions">
+          <a class="btn primary" href="#projects">View projects {{icon('arrow')}}</a>
+          <a class="btn outline" href="#contact">{{icon('mail')}} Get in touch</a>
+        </div>
+        {{socials()}}
+      </div>
+      <figure class="portrait">
+        <img src="{{profile.profile_data.portrait_image}}" alt="{{profile.profile_data.portrait_alt}}" width="320" height="320">
+      </figure>
+    </div>
+    <button class="motion" aria-label="Pause animation" hidden>Ⅱ</button>
+  </section>
+
+  <dl class="facts" aria-label="Key highlights">
+    {% for fact in profile.profile_data.facts %}
+    <div>
+      <dt>{{fact.label}}</dt>
+      <dd>{{fact.value}}</dd>
+    </div>
+    {% endfor %}
+  </dl>
+
+  {% set hidden = profile.hidden_sections %}
+  {% if 'about' not in hidden %}
+  <section id="about" class="section scroll-section" aria-labelledby="about-heading">
+    <div class="section-head">
+      <div>
+        <p class="kicker">Background</p>
+        <h2 id="about-heading">About me</h2>
+      </div>
+    </div>
+    <div class="bio-grid">
+      {% for heading, copy in profile.sections['about'][2] %}
+      <article class="bio-block">
+        <h3>{{heading}}</h3>
+        <p>{{copy}}</p>
+      </article>
+      {% endfor %}
+    </div>
+  </section>
+  {% endif %}
+
+  {% if 'skills' not in hidden %}
+  <section id="skills" class="section scroll-section" aria-labelledby="skills-heading">
+    <div class="section-head">
+      <div>
+        <p class="kicker">Capabilities &amp; Academics</p>
+        <h2 id="skills-heading">Skills &amp; Education</h2>
+      </div>
+    </div>
+    <div class="skills-edu-grid">
+      <div>
+        <h3 class="sub-heading">Technical skills</h3>
+        <div class="skills-list">
+          {% for heading, detail in profile.sections['skills'][2] %}
+          <article class="skill-group">
+            <h4>{{heading}}</h4>
+            <p>{{detail}}</p>
+          </article>
+          {% endfor %}
+        </div>
+      </div>
+      <div>
+        <h3 class="sub-heading">Education</h3>
+        {% for row in profile.sections['education'][2] %}
+        <article class="entry">
+          <h4>{{row[0]}}</h4>
+          {% for line in row[1:] %}<p class="entry-meta">{{line}}</p>{% endfor %}
+        </article>
+        {% endfor %}
+      </div>
+    </div>
+  </section>
+  {% endif %}
+
+  {% if 'experience' not in hidden %}
+  <section id="experience" class="section scroll-section" aria-labelledby="experience-heading">
+    <div class="section-head">
+      <div>
+        <p class="kicker">Career</p>
+        <h2 id="experience-heading">Experience</h2>
+      </div>
+    </div>
+    <div class="timeline">
+      {% for row in profile.sections['experience'][2] %}
+      <article class="entry">
+        <h3>{{row[0]}}</h3>
+        <p class="entry-meta">{{row[1]}}</p>
+        <p>{{row[2]}}</p>
+      </article>
+      {% endfor %}
+    </div>
+  </section>
+  {% endif %}
+
+  {% if 'projects' not in hidden %}
+  <section id="projects" class="section scroll-section" aria-labelledby="projects-heading">
+    <div class="section-head">
+      <div>
+        <p class="kicker">Selected Work</p>
+        <h2 id="projects-heading">Projects</h2>
+      </div>
+      <a class="text-link" href="/projects">View all projects ({{projects|length}}) {{icon('arrow')}}</a>
+    </div>
+    <div class="project-grid two-col">
+      {% for p in featured %}
+      {{project_card(p, 'h3')}}
+      {% endfor %}
+    </div>
+    <div class="section-action">
+      <a class="btn outline" href="/projects">Show all {{projects|length}} projects {{icon('arrow')}}</a>
+    </div>
+  </section>
+  {% endif %}
+
+  {% if 'achievements' not in hidden %}
+  <section id="achievements" class="section scroll-section" aria-labelledby="achievements-heading">
+    <div class="section-head">
+      <div>
+        <p class="kicker">Milestones</p>
+        <h2 id="achievements-heading">Achievements</h2>
+      </div>
+    </div>
+    <div class="cards-three">
+      {% for heading, detail, proof_links in profile.sections['achievements'][2] %}
+      <article class="skill-group">
+        <h3>{{heading}}</h3>
+        <p>{{detail}}</p>
+        {% if proof_links %}
+        <div class="link-row">
+          {% for label, url in proof_links %}
+          <a class="text-link" href="{{url}}" target="_blank" rel="noopener noreferrer">{{label}} {{icon('out')}}</a>
+          {% endfor %}
+        </div>
+        {% endif %}
+      </article>
+      {% endfor %}
+    </div>
+    <div class="coding-profiles" aria-label="Coding profiles">
+      <span class="profiles-label">Coding profiles:</span>
+      {% for label, handle, url in profile.coding_profiles %}
+      <a class="text-link" href="{{url}}" target="_blank" rel="noopener noreferrer">{{label}} ({{handle}})
+        {{icon('out')}}</a>
+      {% endfor %}
+    </div>
+  </section>
+  {% endif %}
+
+  {% if 'certifications' not in hidden %}
+  <section id="certifications" class="section scroll-section" aria-labelledby="certifications-heading">
+    <div class="section-head">
+      <div>
+        <p class="kicker">Credentials</p>
+        <h2 id="certifications-heading">Certifications</h2>
+      </div>
+    </div>
+    <div class="certs-grid">
+      {% for title, issuer, cert_url in profile.sections['certifications'][2] %}
+      <article class="entry cert-entry">
+        <div>
+          <h3>{{title}}</h3>
+          <p class="entry-meta">{{issuer}}</p>
+        </div>
+        {% if cert_url %}
+        <a class="text-link cert-link" href="{{cert_url}}" target="_blank" rel="noopener noreferrer">Certificate
+          {{icon('out')}}</a>
+        {% endif %}
+      </article>
+      {% endfor %}
+    </div>
+    <p class="learning-inline"><strong>Currently exploring:</strong> {{profile.currently_exploring}}</p>
+  </section>
+  {% endif %}
+
+  {% if 'learning' not in hidden %}
+  <section id="learning" class="section scroll-section" aria-labelledby="learning-heading">
+    <div class="section-head">
+      <div>
+        <p class="kicker">Open Resources &amp; Content</p>
+        <h2 id="learning-heading">Learning &amp; Tutorials</h2>
+      </div>
+      <a class="text-link" href="{{profile.github}}" target="_blank" rel="noopener noreferrer">GitHub Profile
+        {{icon('out')}}</a>
+    </div>
+    <div class="cards-three">
+      {% for name, kind, desc, url in profile.learning_resources %}
+      <article class="skill-group">
+        <p class="resource-kind">{{kind}}</p>
+        <h3>{{name}}</h3>
+        <p>{{desc}}</p>
+        <div class="link-row">
+          <a class="text-link" href="{{url}}" target="_blank" rel="noopener noreferrer">Open repository
+            {{icon('out')}}</a>
+        </div>
+      </article>
+      {% endfor %}
+    </div>
+  </section>
+  {% endif %}
+
+  {% for sec in profile.custom_sections %}
+  <section id="{{sec.id}}" class="section scroll-section" aria-labelledby="{{sec.id}}-heading">
+    <div class="section-head">
+      <div>
+        {% if sec.kicker %}<p class="kicker">{{sec.kicker}}</p>{% endif %}
+        <h2 id="{{sec.id}}-heading">{{sec.heading}}</h2>
+        {% if sec.subtitle %}<p class="entry-meta">{{sec.subtitle}}</p>{% endif %}
+      </div>
+    </div>
+    <div class="cards-three">
+      {% for item in sec['items'] %}
+      <article class="skill-group">
+        {% if item.meta %}<p class="resource-kind">{{item.meta}}</p>{% endif %}
+        <h3>{{item.title}}</h3>
+        <p>{{item.description}}</p>
+        {% if item.link_url %}
+        <div class="link-row">
+          <a class="text-link" href="{{item.link_url}}" target="_blank" rel="noopener noreferrer">{{item.link_label or 'Open link'}} {{icon('out')}}</a>
+        </div>
+        {% endif %}
+      </article>
+      {% endfor %}
+    </div>
+  </section>
+  {% endfor %}
+
+  {% if 'contact' not in hidden %}
+  <section id="contact" class="section scroll-section" aria-labelledby="contact-heading">
+    <div class="contact-layout">
+      <div class="contact-intro">
+        <p class="kicker">{{profile.contact_data.kicker}}</p>
+        <h2 id="contact-heading">{{profile.contact_data.heading}}</h2>
+        <p>{{profile.contact_data.description}}</p>
+        {% if downloadable %}
+        <div class="actions">
+          <a class="btn outline" href="/resume/download" download>{{icon('file')}} Download Resume PDF</a>
+        </div>
+        {% endif %}
+      </div>
+      {% include 'form.html' %}
+    </div>
+  </section>
+  {% endif %}
+</div>
+{% endblock %}
+{% block modals %}{% include 'project_modal.html' %}{% endblock %}

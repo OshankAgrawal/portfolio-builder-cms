@@ -1,0 +1,97 @@
+{% macro icon(name) -%}
+<svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round"
+  stroke-linejoin="round" aria-hidden="true">
+  {% if name=='mail' %}
+  <rect x="2" y="4" width="20" height="16" rx="3" />
+  <path d="m3 6 9 7 9-7" />
+  {% elif name=='github' %}
+  <path
+    d="M9 22v-3c-4 1-4-2-6-2m12 5v-4a3 3 0 0 0-1-2c4-.5 7-2 7-7a6 6 0 0 0-2-4c.4-1 .3-2 0-3-2 0-3 1-4 1.5a12 12 0 0 0-6 0C8 3 7 2 5 2a5 5 0 0 0 0 3 6 6 0 0 0-2 4c0 5 3 6.5 7 7a3 3 0 0 0-1 2v2" />
+  {% elif name=='linkedin' %}
+  <rect x="2" y="2" width="20" height="20" rx="3" />
+  <path stroke-width="2.2" d="M7 10v7m0-10v.1m4 10v-7m0 3a3 3 0 0 1 6 0v4" />
+  {% elif name=='file' %}
+  <path d="M14 2H5v20h14V7l-5-5v5h5M9 12h6m-6 4h6" />
+  {% elif name=='menu' %}
+  <path d="M3 6h18M3 12h18M3 18h18" />
+  {% elif name=='close' %}
+  <path d="M18 6 6 18M6 6l12 12" />
+  {% elif name=='out' %}
+  <path d="M5 19 19 5M5 5h14v14" />
+  {% elif name=='left' %}
+  <path d="M21 12H3m7 7-7-7 7-7" />
+  {% else %}
+  <path d="M3 12h18m-7-7 7 7-7 7" />{% endif %}
+</svg>
+{%- endmacro %}
+{% macro tags(p) %}<div class="tags">{% for t in p.stack %}<span>{{t}}</span>{% endfor %}</div>{% endmacro %}
+{% macro socials() %}<div class="social"><a href="{{profile.github}}" aria-label="GitHub">{{icon('github')}}</a><a
+    href="{{profile.linkedin}}" aria-label="LinkedIn">{{icon('linkedin')}}</a><a href="/#contact"
+    aria-label="Contact by message">{{icon('mail')}}</a></div>{% endmacro %}
+{% macro project_card(p, heading_tag='h3') -%}
+<a class="project-card" href="/projects/{{p.slug}}" data-project-preview data-slug="{{p.slug}}" data-title="{{p.title}}"
+  data-category="{{p.category}}" data-status="{{'Local draft' if p.review else p.status}}" data-summary="{{p.summary}}"
+  data-problem="{{p.problem}}" data-stack="{{p.stack|join('|')}}" data-repo="{{p.repo}}" data-demo="{{p.demo}}"
+  data-image="{{p.image}}">
+  <div class="thumb">
+    <img src="{{p.image}}" alt="" width="420" height="190">
+  </div>
+  <div class="meta-line"><span>{{p.category}}</span><span>·</span><span>{{'Local draft' if p.review else
+      p.status}}</span></div>
+  <{{heading_tag}} class="cardtitle">{{p.title}} {{icon('out')}}</{{heading_tag}}>
+  <p>{{p.summary}}</p>
+  {{tags(p)}}
+  <span class="card-cta">Read Case Study {{icon('arrow')}}</span>
+</a>
+{%- endmacro %}
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>{{title}} · {{profile.profile_data.full_name}}</title>
+  <meta name="description" content="{{description}}">
+  <link rel="icon" href="/static/mark.svg">
+  <link rel="stylesheet" href="/static/site.css?v={{css_v}}">
+  <script defer src="/static/site.js?v={{js_v}}"></script>
+</head>
+
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap bar">
+      <a class="brand" href="/#hero"><img width="24" height="26" src="/static/mark.svg"
+          alt="">{{profile.profile_data.brand_name}}</a>
+      <button class="toggle" aria-controls="nav" aria-expanded="false" aria-label="Menu">{{icon('menu')}}</button>
+      <nav id="nav" aria-label="Main">
+        {% set hidden = profile.hidden_sections %}
+        <a href="/#hero" data-section="hero" {% if not key %}aria-current="location" {% endif %}>Home</a>
+        {% if 'about' not in hidden %}<a href="/#about" data-section="about">About</a>{% endif %}
+        {% if 'skills' not in hidden %}<a href="/#skills" data-section="skills">Skills</a>{% endif %}
+        {% if 'experience' not in hidden %}<a href="/#experience" data-section="experience">Experience</a>{% endif %}
+        {% if 'projects' not in hidden %}<a href="/#projects" data-section="projects" {% if key in
+          ['projects','project'] %}aria-current="page" {% endif %}>Projects</a>{% endif %}
+        {% if 'achievements' not in hidden %}<a href="/#achievements" data-section="achievements">Achievements</a>{%
+        endif %}
+        {% if 'certifications' not in hidden %}<a href="/#certifications"
+          data-section="certifications">Certifications</a>{% endif %}
+        {% if 'learning' not in hidden %}<a href="/#learning" data-section="learning">Learning</a>{% endif %}
+        {% for sec in profile.custom_sections %}
+        <a href="/#{{sec.id}}" data-section="{{sec.id}}">{{sec.nav_label or sec.heading}}</a>
+        {% endfor %}
+        {% if 'contact' not in hidden %}<a href="/#contact" data-section="contact">Contact</a>{% endif %}
+      </nav>
+      {% if downloadable %}
+      <a class="btn outline resume" href="/resume/download" download>{{icon('file')}} Resume</a>
+      {% endif %}
+    </div>
+  </header>
+  <main id="main">{% block main %}{% endblock %}</main>
+  <footer class="site-footer">
+    <div class="wrap footer-inner"><span>{{profile.footer_data.copyright}}</span>{{socials()}}</div>
+  </footer>
+  {% block modals %}{% endblock %}
+</body>
+
+</html>

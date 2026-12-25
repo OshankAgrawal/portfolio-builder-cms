@@ -1,0 +1,28 @@
+/* Theme: Soft Pastel (soft-pastel)
+ * Category: Light | Source: ui-ux-pro-max
+ * Font pairing: Outfit + Inter
+ */
+:root {
+  --bg: #F7F6FB;
+  --surface: #FFFFFF;
+  --surface-2: #EFEDF7;
+  --border: #E2DFEE;
+  --border-strong: #CCC7DE;
+  --text: #232136;
+  --muted: #5E5A75;
+  --accent: #5B5EA6;
+  --accent-soft: #ECECF8;
+  --accent-fg: #FFFFFF;
+  --font-heading: 'Outfit', system-ui, sans-serif;
+  --font-body: 'Inter', system-ui, sans-serif;
+  --font-mono: 'IBM Plex Mono', monospace;
+  --radius-card: 16px;
+  --radius-btn: 12px;
+  --radius-badge: 999px;
+  --shadow-card: 0 6px 20px rgba(35, 33, 54, 0.05);
+  --heading-weight: 600;
+  --heading-tracking: -0.02em;
+  --section-gap: 5rem;
+  --bg-pattern: none;
+  --bg-size: cover;
+}

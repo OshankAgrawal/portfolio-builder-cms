@@ -1,0 +1,137 @@
+/* Layout: split-sidebar
+ * Fixed left profile/nav sidebar with scrolling right showcase.
+ */
+.split-mobile-bar {
+  display: none;
+  position: sticky;
+  top: 0;
+  z-index: 40;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0.85rem 1.25rem;
+  background: color-mix(in srgb, var(--bg) 92%, transparent);
+  backdrop-filter: blur(12px);
+  border-bottom: 1px solid var(--border);
+}
+.brand {
+  font-family: var(--font-heading);
+  font-weight: var(--heading-weight);
+  font-size: 1.1rem;
+  text-decoration: none;
+}
+.menu-btn {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-btn);
+  padding: 6px 8px;
+  color: var(--text);
+  cursor: pointer;
+}
+
+.split-shell {
+  display: grid;
+  grid-template-columns: 300px minmax(0, 1fr);
+  min-height: 100vh;
+}
+
+.split-sidebar {
+  position: sticky;
+  top: 0;
+  height: 100vh;
+  overflow-y: auto;
+  background: var(--surface);
+  border-right: 1px solid var(--border);
+  padding: 2rem 1.6rem;
+}
+.sidebar-inner {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  gap: 0.4rem;
+}
+.sidebar-portrait {
+  width: 88px;
+  height: 88px;
+  border-radius: var(--radius-card);
+  overflow: hidden;
+  border: 1px solid var(--border);
+  background: var(--surface-2);
+  margin-bottom: 0.85rem;
+}
+.sidebar-portrait img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.sidebar-name {
+  font-size: 1.38rem;
+  line-height: 1.2;
+}
+.sidebar-headline {
+  font-size: 0.92rem;
+  font-weight: 500;
+  color: var(--accent);
+}
+.sidebar-location {
+  font-size: 0.84rem;
+  font-family: var(--font-mono);
+}
+
+.sidebar-nav {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+  margin-top: 1.75rem;
+  padding-top: 1.25rem;
+  border-top: 1px solid var(--border);
+}
+.sidebar-nav a {
+  text-decoration: none;
+  font-size: 0.9rem;
+  font-weight: 500;
+  color: var(--muted);
+  padding: 0.42rem 0.65rem;
+  border-radius: var(--radius-btn);
+  transition: background-color 0.15s ease, color 0.15s ease;
+}
+.sidebar-nav a:hover {
+  background: var(--surface-2);
+  color: var(--text);
+}
+
+.sidebar-bottom {
+  margin-top: auto;
+  padding-top: 1.5rem;
+}
+.sidebar-bottom .pf-socials { margin-top: 0; margin-bottom: 0.75rem; }
+.sidebar-copy { font-size: 0.8rem; }
+
+.split-main {
+  min-width: 0;
+  padding: 0 clamp(1.25rem, 4vw, 3.5rem) 4rem;
+}
+.split-content {
+  max-width: 900px;
+  margin: 0 auto;
+}
+.split-content .pf-section.hero-section {
+  padding-top: clamp(2.5rem, 6vw, 4.5rem);
+}
+
+@media (max-width: 900px) {
+  .split-mobile-bar { display: flex; }
+  .split-shell { grid-template-columns: 1fr; }
+  .split-sidebar {
+    position: static;
+    height: auto;
+    border-right: none;
+    border-bottom: 1px solid var(--border);
+    padding: 1.5rem 1.25rem;
+  }
+  .sidebar-nav {
+    display: none;
+    margin-top: 1rem;
+  }
+  .sidebar-nav.open { display: flex; }
+  .split-main { padding: 0 1.25rem 3rem; }
+}

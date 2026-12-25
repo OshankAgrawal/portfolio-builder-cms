@@ -1,0 +1,28 @@
+/* Theme: Neo-Brutalist (neo-brutalist)
+ * Category: Bold | Source: ui-ux-pro-max
+ * Font pairing: Syne + Space Grotesk
+ */
+:root {
+  --bg: #FAF7F0;
+  --surface: #FFFFFF;
+  --surface-2: #FFF0B3;
+  --border: #111111;
+  --border-strong: #111111;
+  --text: #111111;
+  --muted: #3F3F46;
+  --accent: #FFCC00;
+  --accent-soft: #FFF0B3;
+  --accent-fg: #111111;
+  --font-heading: 'Syne', system-ui, sans-serif;
+  --font-body: 'Space Grotesk', system-ui, sans-serif;
+  --font-mono: 'JetBrains Mono', monospace;
+  --radius-card: 0px;
+  --radius-btn: 0px;
+  --radius-badge: 0px;
+  --shadow-card: 5px 5px 0 #111111;
+  --heading-weight: 800;
+  --heading-tracking: -0.03em;
+  --section-gap: 5rem;
+  --bg-pattern: none;
+  --bg-size: cover;
+}

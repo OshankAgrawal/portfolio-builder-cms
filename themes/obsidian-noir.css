@@ -1,0 +1,28 @@
+/* Theme: Obsidian Noir (obsidian-noir)
+ * Category: Dark | Source: ui-ux-pro-max
+ * Font pairing: Plus Jakarta Sans + Inter
+ */
+:root {
+  --bg: #0D0F12;
+  --surface: #151921;
+  --surface-2: #1D232E;
+  --border: #262E3C;
+  --border-strong: #374151;
+  --text: #F3F4F6;
+  --muted: #9CA3AF;
+  --accent: #E5A93C;
+  --accent-soft: rgba(229, 169, 60, 0.14);
+  --accent-fg: #0D0F12;
+  --font-heading: 'Plus Jakarta Sans', system-ui, sans-serif;
+  --font-body: 'Inter', system-ui, sans-serif;
+  --font-mono: 'JetBrains Mono', monospace;
+  --radius-card: 12px;
+  --radius-btn: 8px;
+  --radius-badge: 999px;
+  --shadow-card: none;
+  --heading-weight: 700;
+  --heading-tracking: -0.03em;
+  --section-gap: 5rem;
+  --bg-pattern: none;
+  --bg-size: cover;
+}

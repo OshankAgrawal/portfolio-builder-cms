@@ -1,0 +1,28 @@
+/* Theme: Dose (dose)
+ * Category: Light | Source: hallmark
+ * Font pairing: DM Sans + IBM Plex Mono
+ */
+:root {
+  --bg: #F2F7F6;
+  --surface: #FFFFFF;
+  --surface-2: #E6F0EE;
+  --border: #D0E0DC;
+  --border-strong: #B0C8C2;
+  --text: #102220;
+  --muted: #44605C;
+  --accent: #0F766E;
+  --accent-soft: #DCF0ED;
+  --accent-fg: #FFFFFF;
+  --font-heading: 'DM Sans', system-ui, sans-serif;
+  --font-body: 'DM Sans', system-ui, sans-serif;
+  --font-mono: 'IBM Plex Mono', monospace;
+  --radius-card: 12px;
+  --radius-btn: 10px;
+  --radius-badge: 999px;
+  --shadow-card: 0 4px 16px rgba(16, 34, 32, 0.06);
+  --heading-weight: 700;
+  --heading-tracking: -0.025em;
+  --section-gap: 5rem;
+  --bg-pattern: none;
+  --bg-size: cover;
+}
